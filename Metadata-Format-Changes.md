@@ -1,0 +1,85 @@
+On occasion, the extension will make changes to the metadata files that can provide additional information, have additional preprocessing to certain fields, or change the structure of files for various reasons. Most users should not need to worry about this as the majority of metadata is unused by SD WebUI or this extension. However, sometimes SD WebUI or this extension will provide new fields users may want that are missing from older versions of the metadata.
+
+All changes to the metadata files are documented here.
+
+## [model_name].civitai.info
+
+### 1.7.2
+* New section `creator` added:
+```
+{
+    ...
+    "creator": {
+        "username": [str: The creator's username on CivitAI],
+        "image": [str: a hyperlink to a thumbnail of the user's profile picture],
+    },
+    ...
+}
+```
+
+* New section `extensions` added.
+    * This is mostly to keep track of the version of the extension used to generate the file, but other extensions may also add info here.
+```
+{
+    ...
+    "extensions": {
+        "sd_civitai_helper": {
+            "version": [str: version, X.Y.Z]
+        }
+        ...
+    }
+    ...
+```
+
+* The fields `allowNoCredit`, `allowCommercialUse`, `allowDerivatives`, and `allowDifferentLicense` have been moved from the root of the JSON into the `model` field.
+* the previous `description` has been moved under the `model` field.
+* `version info` is now `description` under the root of the JSON.
+* Old format:
+```
+{
+    ...
+    "description": [str: the model description shown on the model's civitai.com page]
+    "allowNoCredit": [bool],
+    "allowCommercialUse": [str],
+    "allowDerivatives": [bool],
+    "allowDifferentLicense": [bool]
+    "version info": [str: version information shown on the "version info" card on the model's civitai.com page.]
+    ...
+},
+```
+* New format:
+
+```
+{
+    ...
+    "description": [str: version information shown on the "version info" card on the model's civitai.com page.],
+    ...
+    "model": {
+        "description": [str: the model description shown on the model's civitai.com page],
+        "allowNoCredit": [bool],
+        "allowCommercialUse": [str],
+        "allowDerivatives": [bool],
+        "allowDifferentLicense": [bool]
+    },
+    ...
+},
+```
+
+### 1.7.0
+* New field, `version info`:
+```
+{
+    ...
+    "version info": [str: version information shown on the "version info" card on the model's civitai.com page.],
+    ...
+}
+```
+
+## [model_name].json
+### 1.7.2
+* Field preprocessing changed for fields `"description"` and `"model": {"description": ...}`. `\u00a0` (non-breaking space) now removed. Trailing newlines removed. Some HTML tags replaced with markdown-equivalents:
+    * `<li>` replaced with `*`
+    * `<code>` and </code> replaced with ``` ` ```
+
+### 1.7.1
+* Added field preprocessing for `description` and `version info`. HTML should now be completely removed from these fields. (BUG: `version info` was not properly sanitized.)
