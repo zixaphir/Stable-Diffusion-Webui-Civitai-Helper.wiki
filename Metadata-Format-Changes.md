@@ -29,6 +29,7 @@ All changes to the metadata files are documented here.
         ...
     }
     ...
+}
 ```
 
 * The fields `allowNoCredit`, `allowCommercialUse`, `allowDerivatives`, and `allowDifferentLicense` have been moved from the root of the JSON into the `model` section.
@@ -92,6 +93,7 @@ All changes to the metadata files are documented here.
         ...
     }
     ...
+}
 ```
 
 ### 1.7.1
