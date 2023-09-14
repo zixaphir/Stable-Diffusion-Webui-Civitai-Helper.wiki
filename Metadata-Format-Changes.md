@@ -80,6 +80,19 @@ All changes to the metadata files are documented here.
 * Field preprocessing changed for fields `"description"` and `"model": {"description": ...}`. `\u00a0` (non-breaking space) now removed. Trailing newlines removed. Some HTML tags replaced with markdown-equivalents:
     * `<li>` replaced with `*`
     * `<code>` and </code> replaced with ``` ` ```
+* New section `extensions` added.
+    * This is mostly to keep track of the version of the extension used to generate the file, but other extensions may also add info here.
+```
+{
+    ...
+    "extensions": {
+        "sd_civitai_helper": {
+            "version": [str: version, X.Y.Z]
+        }
+        ...
+    }
+    ...
+```
 
 ### 1.7.1
 * Added field preprocessing for `description` and `version info`. HTML should now be completely removed from these fields. (BUG: `version info` was not properly sanitized.)
