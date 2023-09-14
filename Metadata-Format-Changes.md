@@ -31,8 +31,8 @@ All changes to the metadata files are documented here.
     ...
 ```
 
-* The fields `allowNoCredit`, `allowCommercialUse`, `allowDerivatives`, and `allowDifferentLicense` have been moved from the root of the JSON into the `model` field.
-* the previous `description` has been moved under the `model` field.
+* The fields `allowNoCredit`, `allowCommercialUse`, `allowDerivatives`, and `allowDifferentLicense` have been moved from the root of the JSON into the `model` section.
+* the previous `description` field has been moved under the `model` section.
 * `version info` is now `description` under the root of the JSON.
 * Old format:
 ```
