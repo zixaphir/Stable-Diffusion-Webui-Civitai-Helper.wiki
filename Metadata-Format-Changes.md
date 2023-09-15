@@ -80,7 +80,7 @@ All changes to the metadata files done by this extension are documented here.
 
 ## [model_name].json
 ### 1.7.2
-* Field preprocessing changed for fields `"description"` and `"model": {"description": ...}`. `\u00a0` (non-breaking space) now removed. Trailing newlines removed. Some HTML tags replaced with markdown-equivalents:
+* Field preprocessing changed for fields `"description"` and `"model": {"description": ...}`. Non-breaking spaces (`\u00a0`) are now removed. Trailing newlines are now removed. Some HTML tags are now replaced with markdown-equivalents:
     * `<li>` replaced with `*`
     * `<code>` and </code> replaced with ``` ` ```
 * New section `extensions` added.
