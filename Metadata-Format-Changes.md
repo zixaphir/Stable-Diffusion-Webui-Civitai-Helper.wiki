@@ -82,7 +82,7 @@ All changes to the metadata files done by this extension are documented here.
 ### 1.7.2
 * Field preprocessing changed for fields `"description"` and `"model": {"description": ...}`. Non-breaking spaces (`\u00a0`) are now removed. Trailing newlines are now removed. Some HTML tags are now replaced with markdown-equivalents:
     * `<li>` replaced with `*`
-    * `<code>` and </code> replaced with ``` ` ```
+    * `<code>` and `</code>` replaced with ``` ` ```
 * New section `extensions` added.
     * This is mostly to keep track of the version of the extension used to generate the file, but other extensions may also add info here.
 ```
