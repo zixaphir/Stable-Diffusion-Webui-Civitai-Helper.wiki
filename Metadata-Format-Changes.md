@@ -1,4 +1,4 @@
-On occasion, the extension will make changes to the metadata files that can provide additional information, have additional preprocessing to certain fields, or change the structure of files for various reasons. Most users should not need to worry about this as the majority of metadata is unused by SD WebUI or this extension. However, sometimes SD WebUI or this extension will provide new fields users may want that are missing from older versions of the metadata.
+On occasion, the extension will make changes to the metadata files that can provide additional information, have additional preprocessing to certain fields, or change the structure of files for various reasons. Most users should not need to worry about this and will be find ignoring these updates as the majority of metadata is unused by SD WebUI or this extension. However, sometimes SD WebUI or this extension will provide new fields users may want that are missing from older versions of the metadata.
 
 All changes to the metadata files done by this extension are documented here.
 
