@@ -6,30 +6,6 @@ All changes to the metadata files done by this extension are documented here.
 
 ## [model_name].civitai.info
 
-### 1.7.4
-* Model description and notes are now enclosed in HTML comments. For more info, see: 
-  * https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/issues/10
-  * https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/13241
-
-Old: 
-```
-{
-    ...
-    "description": "This is a perfectly fine description.",
-    ...
-},
-```
-
-
-New: 
-```
-{
-    ...
-    "description": "<!-- This is a perfectly fine description. -->",
-    ...
-},
-```
-
 ### 1.7.2
 * New section `creator` added:
 ```
@@ -103,6 +79,31 @@ New:
 ```
 
 ## [model_name].json
+
+### 1.7.4
+* Model description and notes are now enclosed in HTML comments. For more info, see: 
+  * https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/issues/10
+  * https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/13241
+
+Old: 
+```
+{
+    ...
+    "description": "This is a perfectly fine description.",
+    ...
+},
+```
+
+
+New: 
+```
+{
+    ...
+    "description": "<!-- This is a perfectly fine description. -->",
+    ...
+},
+```
+
 ### 1.7.2
 * Field preprocessing changed for fields `"description"` and `"model": {"description": ...}`. Non-breaking spaces (`\u00a0`) are now removed. Trailing newlines are now removed. Some HTML tags are now replaced with markdown-equivalents:
     * `<li>` replaced with `*`
