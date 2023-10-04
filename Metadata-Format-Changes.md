@@ -6,6 +6,11 @@ All changes to the metadata files done by this extension are documented here.
 
 ## [model_name].civitai.info
 
+### 1.7.4
+* Model description and notes are now enclosed in HTML comments. For more info, see: 
+  * https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/issues/10
+  * https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/13241
+
 ### 1.7.2
 * New section `creator` added:
 ```
