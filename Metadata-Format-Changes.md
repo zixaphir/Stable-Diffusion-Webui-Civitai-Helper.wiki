@@ -11,6 +11,25 @@ All changes to the metadata files done by this extension are documented here.
   * https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/issues/10
   * https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/13241
 
+Old: 
+```
+{
+    ...
+    "description": "This is a perfectly fine description.",
+    ...
+},
+```
+
+
+New: 
+```
+{
+    ...
+    "description": "<!-- This is a perfectly fine description. -->",
+    ...
+},
+```
+
 ### 1.7.2
 * New section `creator` added:
 ```
