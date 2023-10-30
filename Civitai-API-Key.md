@@ -1,0 +1,1 @@
+Some models on Civitai now require authentication to download. This will require you to
