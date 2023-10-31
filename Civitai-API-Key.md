@@ -16,7 +16,7 @@ Some models on Civitai now require authentication to download. To download these
 
 ![4](https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/assets/438570/1971c4d4-8dea-461a-947f-7176b5d4cd6a)
 
-6. Another Dialog will pop up with your new **API Key**. Click the clipboard icon 📋 to copy it and keep it somewhere safe. You will not be able to see this API key again from Civitai once you close the dialog.
+6. Another Dialog will pop up with your new **API Key**. Click the clipboard icon 📋 to copy it and keep it somewhere safe. You will not be able to see this API key again from Civitai once you close the dialog
 
 7. Paste the API key into SD-WebUI Civitai Helper's settings and click **Apply Settings**
 
