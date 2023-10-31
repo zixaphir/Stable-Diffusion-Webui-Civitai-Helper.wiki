@@ -18,6 +18,6 @@ Some models on Civitai now require authentication to download. To download these
 
 6. Another Dialog will pop up with your new **API Key**. Click the clipboard icon 📋 to copy it and keep it somewhere safe. You will not be able to see this API key again from Civitai once you close the dialog
 
-7. Paste the API key into SD-WebUI Civitai Helper's settings and click **Apply Settings**
+7. Paste the API key into Civitai Helper's settings and click **Apply Settings**
 
 You should now be able to download models that require authentication.
