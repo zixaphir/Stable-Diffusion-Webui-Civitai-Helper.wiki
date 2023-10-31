@@ -1,4 +1,6 @@
-Some models on Civitai now require authentication to download. To download these models you will need to create an API key on Civitai and copy it here. You can do this by following these steps:
+## WARNING: Do not share your API Key with anyone. Your API Key allows unrestricted access to use and edit your account.
+
+Some models on Civitai require authentication to download. To download these models you will need to create an API key on Civitai and copy it here. You can do this by following these steps:
 
 ![1](https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/assets/438570/7cdd0fc3-c7b4-43d1-b2e0-e857b65c546f)
 
