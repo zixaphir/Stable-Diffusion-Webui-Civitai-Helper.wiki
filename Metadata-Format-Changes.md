@@ -79,6 +79,8 @@ All changes to the metadata files done by this extension are documented here.
 ```
 
 ## [model_name].json
+### 1.8.0
+* The `VAE` field on SD Checkpoints is now populated with the filename of the recommended VAE on Civitai if it is provided.
 
 ### 1.7.4
 * Model description and notes are now enclosed in HTML comments. For more info, see: 
