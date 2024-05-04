@@ -1,4 +1,4 @@
-## WARNING: Do not share your API Key with anyone. Your API Key allows unrestricted access to use and edit your account.
+## WARNING: Do not share your API Key with anyone. Your API Key allows unrestricted access to use and edit your Civitai account.
 
 Some models on Civitai require authentication to download. To download these models you will need to create an API key on Civitai and copy it into Civitai Helper's settings. You can do this by following these steps:
 
